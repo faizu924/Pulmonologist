@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#05070a"/>
+  
+  <defs>
+    <radialGradient id="lungG" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+  </defs>
+  <rect x="382" y="80" width="36" height="420" rx="10" fill="#cbd5e1" opacity="0.22"/>
+  <rect x="392" y="60" width="16" height="140" rx="6" fill="#020617" stroke="#64748b" stroke-width="1.5" opacity="0.7"/>
+  <path d="M375,115 C295,115 215,195 205,345 C200,425 235,455 320,445 C355,440 375,415 375,380 Z" fill="url(#lungG)" stroke="#475569" stroke-width="2"/>
+  <path d="M425,115 C505,115 585,195 595,345 C600,425 565,455 480,445 C445,440 425,415 425,380 Z" fill="url(#lungG)" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="430" cy="355" rx="55" ry="75" fill="#94a3b8" opacity="0.28"/>
+  
+    <path d="M380,135 Q270,155 215,210" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,135 Q530,155 585,210" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+    <path d="M380,177 Q270,199 215,250" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,177 Q530,199 585,250" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+    <path d="M380,219 Q270,243 215,290" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,219 Q530,243 585,290" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+    <path d="M380,261 Q270,287 215,330" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,261 Q530,287 585,330" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+    <path d="M380,303 Q270,331 215,370" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,303 Q530,331 585,370" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+    <path d="M380,345 Q270,375 215,410" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,345 Q530,375 585,410" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+    <path d="M380,387 Q270,419 215,450" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+    <path d="M420,387 Q530,419 585,450" fill="none" stroke="#cbd5e1" stroke-width="6" opacity="0.18" stroke-linecap="round"/>
+  
+  <path d="M195,455 Q290,415 380,445" fill="none" stroke="#94a3b8" stroke-width="3" opacity="0.45"/>
+  <path d="M420,445 Q510,415 605,455" fill="none" stroke="#94a3b8" stroke-width="3" opacity="0.45"/>
+  <text x="740" y="80" text-anchor="end" fill="#38bdf8" font-family="monospace" font-size="22" font-weight="bold">PA</text>
+
+  <text x="24" y="34" fill="#94a3b8" font-family="monospace" font-size="14" font-weight="bold">CHEST X-RAY (PA/FRONTAL)</text>
+  <text x="24" y="54" fill="#64748b" font-family="monospace" font-size="12">16 Dec 2026 • Clear Lung Fields</text>
+  <text x="776" y="580" text-anchor="end" fill="#475569" font-family="sans-serif" font-size="11">Illustrative Prototype Sample – Not for Clinical Diagnosis</text>
+</svg>
