@@ -1,7 +1,6 @@
 import React from 'react';
 import {
   X,
-  CheckCircle2,
   Play,
   UserX,
   FileText,
@@ -186,14 +185,6 @@ export const PatientPopupModal: React.FC<PatientPopupModalProps> = ({
 
             {/* Action Buttons */}
             <div className="mt-5 flex flex-wrap items-center gap-2">
-              <button
-                onClick={() => onUpdateStatus(appointment.id, 'Checked In')}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-teal-700 transition-colors shadow-xs cursor-pointer"
-              >
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                <span>Check In</span>
-              </button>
-
               <button
                 onClick={() => onStartConsultation(appointment)}
                 className="inline-flex items-center gap-1.5 rounded-xl bg-sky-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-sky-700 transition-colors shadow-xs cursor-pointer"

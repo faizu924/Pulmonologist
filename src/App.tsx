@@ -246,7 +246,7 @@ export function App() {
                   appointments={appointments}
                   selectedDate={selectedDate}
                   selectedAppointmentId={popupAppointment?.id}
-                  onSelectAppointment={(apt) => setPopupAppointment(apt)}
+                  onSelectAppointment={handleOpenEmr}
                 />
 
                 <DoctorSchedule events={INITIAL_SCHEDULE} />
