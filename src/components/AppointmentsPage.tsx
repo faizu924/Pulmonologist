@@ -13,7 +13,6 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
   appointments,
   onUpdateStatus,
   onStartConsultation,
-  onOpenEmr,
 }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<string>('All Status');
@@ -123,8 +122,7 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
                 return (
                   <div
                     key={apt.id}
-                    onClick={() => onOpenEmr(apt)}
-                    className="sm:col-span-2 rounded-3xl bg-white p-5 shadow-lg border border-slate-200 flex flex-col sm:flex-row gap-5 relative cursor-pointer hover:shadow-xl hover:border-teal-200 transition-all"
+                    className="sm:col-span-2 rounded-3xl bg-white p-5 shadow-lg border border-slate-200 flex flex-col sm:flex-row gap-5 relative transition-all"
                   >
                     <button
                       onClick={(e) => {
@@ -211,7 +209,7 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
                           }}
                           className="rounded-full bg-sky-500 px-4 py-1.5 text-[11px] font-bold text-white hover:bg-sky-600 cursor-pointer"
                         >
-                          Consult
+                          Start Consultation
                         </button>
                       </div>
                     </div>
@@ -222,7 +220,7 @@ export const AppointmentsPage: React.FC<AppointmentsPageProps> = ({
               return (
                 <div
                   key={apt.id}
-                  onClick={() => onOpenEmr(apt)}
+                  onClick={() => setSelectedId(apt.id)}
                   className="flex flex-col items-center cursor-pointer group"
                 >
                   <div className="relative w-full rounded-2xl border border-slate-100 bg-white px-3 pt-6 pb-4 text-center shadow-[0_2px_10px_rgba(15,23,42,0.03)] group-hover:border-teal-200 group-hover:shadow-md transition-all">
