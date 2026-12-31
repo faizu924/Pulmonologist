@@ -97,9 +97,9 @@ export function App() {
         showToast(`Consultation note saved for ${note.patientName}`);
     };
     return (<div className="min-h-screen bg-[#f4f7fb] pb-12">
-      {/* Upper Header (smoothly fades/slides out when scrolled down without layout shift) */}
+      {/* Upper Header (smoothly fades/slides out when scrolled down on desktop; stays accessible on mobile/tablet) */}
       <div className={`sticky top-0 z-40 transition-all duration-300 ease-out ${isScrolledDown
-            ? 'opacity-0 -translate-y-full pointer-events-none'
+            ? 'lg:opacity-0 lg:-translate-y-full lg:pointer-events-none'
             : 'opacity-100 translate-y-0'}`}>
         <Header activeTab={location.pathname.startsWith('/emr') ||
             location.pathname === '/appointments'
@@ -124,7 +124,7 @@ export function App() {
         </div>)}
 
       {/* Toast Notification */}
-      {toastMessage && (<div className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-semibold text-white shadow-lg">
+      {toastMessage && (<div className="fixed bottom-5 right-4 left-4 sm:left-auto sm:right-5 z-50 flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-semibold text-white shadow-lg">
           <CheckCircle2 className="h-4 w-4 text-emerald-400"/>
           <span>{toastMessage}</span>
         </div>)}
@@ -185,8 +185,8 @@ export function App() {
       {/* Floating Interactive Patient Popup Modal */}
       <PatientPopupModal appointment={popupAppointment} onClose={() => setPopupAppointment(null)} onUpdateStatus={handleUpdateAppointmentStatus} onStartConsultation={handleStartConsultation} onViewFullProfile={handleViewFullProfile}/>
 
-      {/* Down Header (smoothly fades/slides in when scrolled down) */}
-      <div className={`fixed bottom-4 left-1/2 -translate-x-1/2 z-40 transition-all duration-300 ease-out ${isScrolledDown
+      {/* Down Header (smoothly fades/slides in when scrolled down on tablet/desktop; hidden on mobile) */}
+      <div className={`hidden md:block fixed bottom-4 left-1/2 -translate-x-1/2 z-40 transition-all duration-300 ease-out ${isScrolledDown
             ? 'opacity-100 translate-y-0'
             : 'opacity-0 translate-y-6 pointer-events-none'}`}>
         <nav className="flex items-center gap-1 rounded-full bg-white/95 backdrop-blur-md px-3 py-1.5 shadow-[0_8px_30px_rgba(15,23,42,0.12)] border border-slate-200/80">
